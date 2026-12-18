@@ -1,4 +1,4 @@
-OverTake Racing (`TopDownRacingGame_NetBeans`)
+# OverTake Racing (`TopDownRacingGame_NetBeans`)
 
 A 2-player local split-screen top-down racing game built with **Java 17** and **JavaFX** in **Apache NetBeans**.
 
