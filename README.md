@@ -1,4 +1,4 @@
-# Apex Split-Screen Racing (`TopDownRacingGame_NetBeans`)
+OverTake Racing (`TopDownRacingGame_NetBeans`)
 
 A 2-player local split-screen top-down racing game built with **Java 17** and **JavaFX** in **Apache NetBeans**.
 
@@ -9,9 +9,9 @@ A 2-player local split-screen top-down racing game built with **Java 17** and **
 
 ## Features
 - **3 Playable Vehicles** with distinct stats, mass, and collision physics:
-  - *Apex GT Sports* (high top speed, twin-stripe supercar)
-  - *Titan Armored Truck* (heavy ramming rig, resistant to impacts)
-  - *Viper Superbike* (fast launch & agile cornering)
+  - * GT Sports* (high top speed, twin-stripe supercar)
+  - * Armored Truck* (heavy ramming rig, resistant to impacts)
+  - * Superbike* (fast launch & agile cornering)
 - **Player-to-Player Collisions:** Mass-based knockback, momentum transfer, and steering deflection when cars bump into each other.
 - **Track Objects:** Boost pads, obstacles, repair pickups, and oil spills (true drift/slide momentum without getting stuck in place).
 - **Split-Screen HUD & Pause Menu:** Live speed, lap/checkpoint progress, directional target arrow, and `ESC` pause overlay.
@@ -52,4 +52,4 @@ A 2-player local split-screen top-down racing game built with **Java 17** and **
 | **Moaz** | `feature-track-objects` | `Track.java`, `Checkpoint.java`, `TrackObject.java`, `Boost.java`, `Obstacle.java`, `OilSpill.java`, `RepairPickup.java` |
 | **Ziad** | `feature-police-mode` | `PoliceCar.java`, `PolicePursuitMode.java` (AI patrol, chase & bust mechanics) |
 | **Youssef** | `feature-zombie-mode` | `Zombie.java`, `ZombieSurvivalMode.java`, `NormalRaceMode.java`, `GameMode.java` (endless zombie waves & race modes) |
-| **Abdo** | `feature-ui-view` | `MenuView.java`, `SplitScreenRenderer.java` (menu UI, split-screen rendering & HUD) |
+| **abdelrahman** | `feature-ui-view` | `MenuView.java`, `SplitScreenRenderer.java` (menu UI, split-screen rendering & HUD) |
