@@ -47,7 +47,7 @@ A 2-player local split-screen top-down racing game built with **Java 17** and **
 ## Team Members & Responsibilities
 | Name | Role / Branch | Assigned Files & Work |
 | :--- | :--- | :--- |
-| **Ahmed** *(Team Leader)* | `main` | Repository setup, `.gitignore`, `README.md`, `Main.java`, `GameController.java` |
+| **Ahmed** | `main` | Repository setup, `.gitignore`, `README.md`, `Main.java`, `GameController.java` |
 | **Alfeky** | `feature-vehicles` | `Vehicle.java`, `SportsCar.java`, `Truck.java`, `Bike.java` (vehicle physics & car-to-car collisions) |
 | **Moaz** | `feature-track-objects` | `Track.java`, `Checkpoint.java`, `TrackObject.java`, `Boost.java`, `Obstacle.java`, `OilSpill.java`, `RepairPickup.java` |
 | **Ziad** | `feature-police-mode` | `PoliceCar.java`, `PolicePursuitMode.java` (AI patrol, chase & bust mechanics) |
