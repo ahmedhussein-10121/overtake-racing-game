@@ -1,6 +1,14 @@
-# Apex Split-Screen Racing (`TopDownRacingGame_NetBeans`)
+# Overtake Racing (`TopDownRacingGame_NetBeans`)
 
 A 2-player local split-screen top-down racing game built with **Java 17** and **JavaFX** in **Apache NetBeans**.
+
+## Screenshots
+
+### Main Menu
+![Overtake Racing Main Menu](screenshots/menu.png)
+
+### Split-Screen Gameplay
+![Overtake Racing Gameplay](screenshots/gameplay.png)
 
 ## Game Modes
 - **Normal Race:** Head-to-head checkpoint racing across customizable lap counts (1, 3, or 5 laps) on two tracks (*Grand Metro Circuit* and *Neon Night City*).
@@ -9,8 +17,8 @@ A 2-player local split-screen top-down racing game built with **Java 17** and **
 
 ## Features
 - **3 Playable Vehicles** with distinct stats, mass, and collision physics:
-  - *Apex GT Sports* (high top speed, twin-stripe supercar)
-  - *Titan Armored Truck* (heavy ramming rig, resistant to impacts)
+  - *GT Sports* (`Apex GT Sports` — highest top speed, twin-stripe supercar, spins on hard impact)
+  - *Armored Truck* (`Titan Armored Truck` — heavy ramming rig, shrugs off barriers and zombie hordes)
   - *Viper Superbike* (fast launch & agile cornering)
 - **Player-to-Player Collisions:** Mass-based knockback, momentum transfer, and steering deflection when cars bump into each other.
 - **Track Objects:** Boost pads, obstacles, repair pickups, and oil spills (true drift/slide momentum without getting stuck in place).
