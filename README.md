@@ -2,14 +2,6 @@
 
 A 2-player local split-screen top-down racing game built with **Java 17** and **JavaFX** in **Apache NetBeans**.
 
-## Screenshots
-
-### Main Menu
-![Overtake Racing Main Menu](screenshots/menu.png)
-
-### Split-Screen Gameplay
-![Overtake Racing Gameplay](screenshots/gameplay.png)
-
 ## Game Modes
 - **Normal Race:** Head-to-head checkpoint racing across customizable lap counts (1, 3, or 5 laps) on two tracks (*Grand Metro Circuit* and *Neon Night City*).
 - **Police Pursuit:** Race while evading patrolling AI police cars that chase nearby players and try to bust them.
